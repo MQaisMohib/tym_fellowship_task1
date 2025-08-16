@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+background-color: rgb(24, 24, 204);
+}
+.logo{
+    margin-right: 40%;
+}
+.logo img{
+    height: 100px;
+    width: 100px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin-left: 30px;
+}
+.text h1{
+    color: white;
+    font-size: 48px;
+    font-weight: bolder;
+}
+.text p{
+    max-width: 600px;
+    color: white;
+    font-size: 20px;
+}
+.text button{
+    margin-top: 10px;
+    padding: 10px 40px;
+    border: none;
+    border-radius: 20px;
+}
+.header{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+}
+.pepsi-can img{
+    height: 400px;
+    margin-left: 100px;
+}
+.pepsi-cans{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.pepsi-cans img{
+    height: 70px;
+    width: 80px;
+}
